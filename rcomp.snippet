@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<CodeSnippets  xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+	<CodeSnippet Format="1.0.0">
+		<Header>
+			<Title>rcomp</Title>
+			<Shortcut>rcomp</Shortcut>
+			<Description>Code snippet for RequireComponent attribute</Description>
+			<Author>Quin Henshaw</Author>
+			<SnippetTypes>
+				<SnippetType>Expansion</SnippetType>
+			</SnippetTypes>
+		</Header>
+		<Snippet>
+			<Declarations>
+				<Literal>
+					<ID>type</ID>
+					<ToolTip>Component type</ToolTip>
+					<Default>Rigidbody</Default>
+				</Literal>
+			</Declarations>
+			<Code Language="csharp"><![CDATA[[RequireComponent(typeof($type$))]$end$]]>
+			</Code>
+		</Snippet>
+	</CodeSnippet>
+</CodeSnippets>
